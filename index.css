@@ -1,0 +1,123 @@
+@font-face {
+    font-family: "MyCustomFont";
+    /* Choose a name for your font family */
+    src: url("assets/fonts/young-serif/YoungSerif-Regular.ttf") format("truetype");
+    /* Path to your font file */
+    font-weight: normal;
+    /* Define font weight if applicable */
+    font-style: normal;
+    /* Define font style if applicable */
+}
+
+@font-face {
+    font-family: "MyCustomFont1";
+    /* Choose a name for your font family */
+    src: url("assets/fonts/outfit/Outfit-VariableFont_wght.ttf") format("truetype");
+    /* Path to your font file */
+    font-weight: normal;
+    /* Define font weight if applicable */
+    font-style: normal;
+    /* Define font style if applicable */
+}
+
+* {
+    font-family: "MyCustomFont1", sans-serif;
+}
+
+body {
+    background-color: #f3e5d8;
+}
+
+.container {
+    width: 600px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    /* display: flex;
+    justify-content: center; */
+}
+
+h1 {
+    font-family: "MyCustomFont", sans-serif;
+    font-weight: normal;
+    /* color: #2a2927; */
+}
+
+p {
+    color: gray;
+    font-weight: 100px;
+}
+
+img {
+    width: 600px;
+    height: 250px;
+    border-radius: 15px;
+}
+
+.redBox {
+    background-color: #fff7fc;
+    font-weight: bold;
+    color: #6c2f48;
+    padding: 5px 0;
+    border-radius: 20px;
+}
+
+.redBox h3 {
+    padding: 20px 0 0 30px;
+}
+
+.redBox ul {
+    margin-left: 20px;
+}
+
+li {
+    padding: 5px 15px;
+}
+
+li a {
+    color: #655d59;
+    font-weight: bold;
+}
+
+li .lol {
+    color: gray;
+    font-weight: normal;
+}
+
+.ingred,
+.instr,
+.nutr {
+    color: brown;
+    /* padding: 0; */
+}
+
+.ingred ul {
+    margin-left: -20px;
+    list-style-type: square;
+}
+
+.instr ol {
+    margin-left: -15px;
+    font-weight: bold;
+}
+
+.nutr table {
+    width: 100%;
+    border-spacing: 0;
+}
+
+.nutr table tr th {
+    text-align: left;
+    border-bottom: 1px solid gray;
+    padding: 10px;
+}
+
+tr th:first-child {
+    color: gray;
+    font-weight: normal;
+}
+
+table tr:last-child th {
+    border-bottom-color: transparent;
+}
